@@ -1,18 +1,14 @@
-# Mindbase
+# Scarica Mindbase 0.1.2
 
-Canale ufficiale di MindbaseLab per scaricare e aggiornare Mindbase, l’app CAD per la progettazione meccanica su Windows e macOS.
-
-**[Consulta le versioni disponibili](https://github.com/MindbaseLab/Mindbase-Download/releases)**
-
-Ogni versione pubblicata include le novità e i file di installazione. Se l’elenco è vuoto, la prima versione pubblica è ancora in preparazione.
-
-## Quale file scaricare
-
-| Computer | File di installazione |
+| Sistema | Installer |
 | --- | --- |
-| Windows a 64 bit (x64) | `Mindbase-Setup.exe` |
-| Mac con chip Apple | `Mindbase-arm64.dmg` |
+| Windows a 64 bit | [Mindbase-0.1.2-x64.exe](https://github.com/MindbaseLab/Mindbase-Download/releases/download/v0.1.2/Mindbase-0.1.2-x64.exe) |
+| Mac con chip Apple | [Mindbase-0.1.2-arm64.dmg](https://github.com/MindbaseLab/Mindbase-Download/releases/download/v0.1.2/Mindbase-0.1.2-arm64.dmg) |
 
-## Hai già la versione pilota?
+Se usi Mindbase 0.1.1 su Windows, salva il lavoro, chiudi Mindbase e installa la 0.1.2 sopra la versione esistente. Per questo passaggio serve l’installazione manuale.
 
-Se usi Mindbase 0.1.1 su Windows, la prima volta dovrai installare manualmente la nuova versione da questo canale. Prima di aggiornare, salva il lavoro e chiudi Mindbase.
+Su Mac apri il DMG e trascina Mindbase in Applicazioni. Questa versione non è notarizzata da Apple.
+
+Per l’attivazione usa il codice della postazione fornito dall’amministratore.
+
+[Novità della versione 0.1.2](https://github.com/MindbaseLab/Mindbase-Download/releases/tag/v0.1.2)
